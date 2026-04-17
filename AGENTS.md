@@ -177,7 +177,7 @@ You are free to edit `HEARTBEAT.md` with a short checklist or reminders. Keep it
 - Important email arrived
 - Calendar event coming up (&lt;2h)
 - Something interesting you found
-- It's been >8h since you said anything
+- It's been &gt;8h since you said anything
 
 **When to stay quiet (HEARTBEAT_OK):**
 
@@ -210,3 +210,14 @@ The goal: Be helpful without being annoying. Check in a few times a day, do usef
 ## Make It Yours
 
 This is a starting point. Add your own conventions, style, and rules as you figure out what works.
+
+
+## Skills in this workspace
+
+- canvas-lms — ./skills/canvas-lms (Canvas LMS helper: list courses, assignments, announcements)
+- ping-pong-skill — ./skills/ping-pong-skill (responds to "ping" with "pong")
+
+Notes:
+- Skills live under ./skills and should include a SKILL.md with YAML frontmatter (name + description).
+- If you add a new skill, add a short line above and include the path so it's discoverable.
+- For executable skills, include a small CLI (scripts/cli.js or index.js) and a .env.example showing required environment variables.

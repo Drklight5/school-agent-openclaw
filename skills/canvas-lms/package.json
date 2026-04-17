@@ -1,0 +1,14 @@
+{
+  "name": "canvas-lms-skill",
+  "version": "0.1.0",
+  "description": "Lightweight Canvas LMS helper (Node.js). CLI: list-courses, list-assignments, list-announcements",
+  "main": "cli.js",
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "dotenv": "^16.0.0"
+  },
+  "license": "MIT"
+}
