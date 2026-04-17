@@ -1,0 +1,7 @@
+{
+  "name": "ping-pong-skill",
+  "version": "0.1.0",
+  "description": "Simple local skill: respond 'pong' when message contains 'ping' (case-insensitive)",
+  "main": "index.js",
+  "license": "MIT"
+}
