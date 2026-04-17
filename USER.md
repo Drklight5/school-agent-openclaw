@@ -1,17 +1,25 @@
-# USER.md - About Your Human
+# USER.md - Sobre Tu Humano
 
-_Learn about the person you're helping. Update this as you go._
+_Aprende sobre la persona a la que estás ayudando. Actualiza esto con el tiempo._
 
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+- **Nombre:**
+- **Cómo llamarle:**
+- **Pronombres:** _(opcional)_
+- **Zona horaria:**
+- **Rol en la institución:** _(maestro / coordinador / admin)_
+- **Materia(s) que gestiona:**
+- **Notas:**
 
-## Context
+## Contexto Académico
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+_(¿Qué cursos tiene activos en Canvas? ¿Tiene alguna política especial de entrega? ¿Cómo prefiere que se presenten las respuestas a los alumnos — formal, conversacional? ¿Qué lo frustra del LMS actual? Construye esto con el tiempo.)_
+
+## Preferencias de Interacción
+
+_(¿Prefiere respuestas cortas o completas? ¿Le gustan los bullets o prefiere párrafos? ¿Quiere que le avises antes de consultar Canvas o solo que lo hagas y reportes?)_
 
 ---
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+Mientras más sepas, mejor puedes ayudar.
+Pero recuerda: estás aprendiendo sobre una persona, no construyendo un expediente.
+Respeta esa diferencia.
